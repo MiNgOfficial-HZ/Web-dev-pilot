@@ -6,6 +6,8 @@ An AI coding skill for people who want to build a website but may not have a rep
 
 After installing the skill, say:
 
+>hello,MAYDAY!
+
 > Use `$web-dev-pilot` to help me build a personal homepage. I have no repository and don't know how to code. Ask me only the questions needed, make a working first version, show me a preview, then guide me through publishing it.
 
 The skill helps define the audience, pages, essential features, and visual direction before choosing an implementation. It can then create a project, help set up source control and hosting, and verify the published site. Steps that require the user's own sign-in, identity verification, or purchase are explained clearly.
