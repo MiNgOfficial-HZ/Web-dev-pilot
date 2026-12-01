@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+<title id="title">Web Dev Pilot</title><desc id="desc">From your first idea to a working website.</desc>
+<rect width="1280" height="400" rx="24" fill="#121a22"/>
+<path d="M850 0V400M970 0V400M1090 0V400M1210 0V400M800 80H1280M800 200H1280M800 320H1280" stroke="#22303b" fill="none"/>
+<rect x="64" y="60" width="153" height="28" rx="5" fill="#26372b"/>
+<text x="78" y="79" fill="#b9e87b" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">AI CODING SKILL</text>
+<text x="60" y="190" fill="#f1f4ee" font-family="Arial,sans-serif" font-size="85" font-weight="700" letter-spacing="-4">Web Dev Pilot</text>
+<text x="65" y="242" fill="#aab8c5" font-family="Arial,sans-serif" font-size="25">From your first idea to a working website.</text>
+<path d="M65 305H595" stroke="#34434f"/>
+<text x="65" y="340" fill="#b9e87b" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">PLAN</text>
+<text x="210" y="340" fill="#c4ced6" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">BUILD</text>
+<text x="365" y="340" fill="#c4ced6" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">PREVIEW</text>
+<text x="540" y="340" fill="#c4ced6" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">SHIP</text>
+<rect x="875" y="91" width="286" height="220" rx="16" fill="#1b2731" stroke="#42535f"/>
+<path d="M875 132H1161" stroke="#42535f"/>
+<circle cx="898" cy="112" r="4" fill="#b9e87b"/><circle cx="914" cy="112" r="4" fill="#5b6a75"/><circle cx="930" cy="112" r="4" fill="#5b6a75"/>
+<path d="M947 183L919 211L947 239M1089 183L1117 211L1089 239M1038 170L999 254" stroke="#b9e87b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="1078" y="285" width="111" height="37" rx="7" fill="#b9e87b"/><text x="1094" y="309" fill="#18251b" font-family="Arial,sans-serif" font-size="13" font-weight="700">READY TO GO</text>
+</svg>
