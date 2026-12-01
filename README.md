@@ -13,8 +13,8 @@
   <a href="https://github.com/MiNgOfficial-HZ/Web-dev-pilot/graphs/contributors"><img src="https://img.shields.io/github/contributors/MiNgOfficial-HZ/Web-dev-pilot?style=flat-square&amp;labelColor=202832&amp;color=b9e87b" alt="Contributors"></a>
   <a href="https://github.com/MiNgOfficial-HZ/Web-dev-pilot/commits/main/"><img src="https://img.shields.io/github/last-commit/MiNgOfficial-HZ/Web-dev-pilot?style=flat-square&amp;labelColor=202832&amp;color=9bc5f0" alt="Last commit"></a>
   <a href="https://github.com/MiNgOfficial-HZ/Web-dev-pilot/issues"><img src="https://img.shields.io/github/issues/MiNgOfficial-HZ/Web-dev-pilot?style=flat-square&amp;labelColor=202832&amp;color=e7cf98" alt="Open issues"></a>
-  <a href="#copyright"><img src="https://img.shields.io/badge/license-not_specified-abb7c4?style=flat-square&amp;labelColor=202832" alt="License not specified"></a>
-  <a href="NOTICE.md"><img src="https://img.shields.io/badge/copyright-all_rights_reserved-c0b0ef?style=flat-square&amp;labelColor=202832" alt="Copyright — all rights reserved"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-b9e87b?style=flat-square&amp;labelColor=202832" alt="MIT License"></a>
+  <a href="NOTICE.md"><img src="https://img.shields.io/badge/copyright-2026_contributors-c0b0ef?style=flat-square&amp;labelColor=202832" alt="Copyright 2026 Web Dev Pilot contributors"></a>
 </p>
 
 <p align="center">
@@ -122,7 +122,8 @@ Thanks to everyone who helps improve the skill, documentation, and tooling. See 
 
 ## Copyright
 
-Copyright © 2026 Web Dev Pilot contributors. All rights reserved by the respective copyright holders.
+Licensed under the MIT License.  
+Copyright © 2026 Web Dev Pilot contributors.
 
-This repository currently has no project-wide license. See [NOTICE.md](NOTICE.md) for the copyright notice and third-party service acknowledgements.
+See [LICENSE](LICENSE) for the full terms and [NOTICE.md](NOTICE.md) for third-party service acknowledgements.
 

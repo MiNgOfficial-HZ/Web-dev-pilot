@@ -1,8 +1,9 @@
 # Copyright and acknowledgements
 
-Copyright © 2026 Web Dev Pilot contributors. All rights reserved by the respective copyright holders.
+Licensed under the MIT License.
+Copyright © 2026 Web Dev Pilot contributors.
 
-No project-wide license has been selected for this repository. This notice does not grant a license or change the rights held by individual contributors.
+The project's code, skill instructions, documentation, templates, and bundled illustrations are licensed under the [MIT License](LICENSE). Third-party materials remain subject to their respective terms.
 
 ## Third-party services and names
 
