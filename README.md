@@ -10,6 +10,14 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/MiNgOfficial-HZ/Web-dev-pilot/graphs/contributors"><img src="https://img.shields.io/github/contributors/MiNgOfficial-HZ/Web-dev-pilot?style=flat-square&amp;labelColor=202832&amp;color=b9e87b" alt="Contributors"></a>
+  <a href="https://github.com/MiNgOfficial-HZ/Web-dev-pilot/commits/main/"><img src="https://img.shields.io/github/last-commit/MiNgOfficial-HZ/Web-dev-pilot?style=flat-square&amp;labelColor=202832&amp;color=9bc5f0" alt="Last commit"></a>
+  <a href="https://github.com/MiNgOfficial-HZ/Web-dev-pilot/issues"><img src="https://img.shields.io/github/issues/MiNgOfficial-HZ/Web-dev-pilot?style=flat-square&amp;labelColor=202832&amp;color=e7cf98" alt="Open issues"></a>
+  <a href="#copyright"><img src="https://img.shields.io/badge/license-not_specified-abb7c4?style=flat-square&amp;labelColor=202832" alt="License not specified"></a>
+  <a href="NOTICE.md"><img src="https://img.shields.io/badge/copyright-all_rights_reserved-c0b0ef?style=flat-square&amp;labelColor=202832" alt="Copyright — all rights reserved"></a>
+</p>
+
+<p align="center">
   <strong>You bring the idea. Your AI assistant helps build the website.</strong><br>
   Plan the pages, write the code, review the preview, and publish with guidance at every step.
 </p>
@@ -107,4 +115,14 @@ python scripts/test_tools.py
 Use an AI coding assistant with access to your project files and a terminal. Browser and service connections are needed for visual checks and publishing. The host environment supplies those capabilities.
 
 Project details belong in your own task records.
+
+## Contributors
+
+Thanks to everyone who helps improve the skill, documentation, and tooling. See the [contributor history](https://github.com/MiNgOfficial-HZ/Web-dev-pilot/graphs/contributors) for the current list and individual contributions.
+
+## Copyright
+
+Copyright © 2026 Web Dev Pilot contributors. All rights reserved by the respective copyright holders.
+
+This repository currently has no project-wide license. See [NOTICE.md](NOTICE.md) for the copyright notice and third-party service acknowledgements.
 
